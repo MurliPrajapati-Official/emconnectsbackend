@@ -1,0 +1,12 @@
+# Node modules
+node_modules/
+
+# Local env / secrets
+.env
+.dev.vars
+data/db.encrypted
+
+# Wrangler / Cloudflare / Build outputs
+.wrangler/
+dist/
+build/

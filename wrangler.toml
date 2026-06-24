@@ -1,0 +1,13 @@
+name = "em-connect-api"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = [ "nodejs_compat" ]
+
+# [vars]
+# Environment variables like ADMIN_PASSWORD and JWT_SECRET should be defined as Cloudflare Secrets.
+
+[[d1_databases]]
+binding = "DB"
+database_name = "em-connect-db"
+database_id = "3e67bc8b-b883-4401-875c-398e2f1585ea"
+

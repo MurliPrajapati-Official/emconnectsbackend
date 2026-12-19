@@ -9,5 +9,5 @@ compatibility_flags = [ "nodejs_compat" ]
 [[d1_databases]]
 binding = "DB"
 database_name = "em-connect-db"
-database_id = "3e67bc8b-b883-4401-875c-398e2f1585ea"
-
+# Fill in your own D1 database id after creating the database with `wrangler d1 create em-connect-db`
+database_id = ""
